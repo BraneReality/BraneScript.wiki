@@ -20,7 +20,7 @@ int main()
            return a + b;
         }
     }
-    ");
+    )";
     StaticAnalyzer analyzer;
     analyzer.load("test", testString);
     analyzer.validate("test");
